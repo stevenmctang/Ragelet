@@ -1,0 +1,74 @@
+:root {
+    --bg-dark: #0f172a;
+    --panel-dark: #1e293b;
+    --accent-purple: #6366f1;
+    --accent-green: #22c55e;
+    --text-main: #f8fafc;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+}
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: var(--panel-dark);
+    padding: 20px;
+    border-right: 2px solid #334155;
+}
+
+.main-content {
+    flex-1: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.pack-card {
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    padding: 20px;
+    border-radius: 12px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.btn-primary, .btn-success {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.btn-primary { background-color: var(--accent-purple); }
+.btn-success { background-color: var(--accent-green); margin-top: 10px; }
+
+.btn-primary:active, .btn-success:active { transform: scale(0.95); }
+
+.inventory-grid {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.item-badge {
+    background-color: var(--panel-dark);
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #334155;
+    min-width: 100px;
+    text-align: center;
+}

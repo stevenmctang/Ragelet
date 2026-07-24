@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ragelet - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <h2>Ragelet</h2>
+            <div class="user-stats">
+                <p>Welcome, <span id="username">...</span></p>
+                <p>Tokens: <span id="token-count">0</span> 🪙</p>
+            </div>
+            <button id="clicker-btn" class="btn-primary">Earn Tokens (+5)</button>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <section class="market-section">
+                <h3>The Market</h3>
+                <div class="pack-card">
+                    <h4>Chaos Pack</h4>
+                    <p>Cost: 25 Tokens</p>
+                    <button id="open-pack-btn" class="btn-success">Open Pack</button>
+                </div>
+                <div id="drop-display" class="drop-display"></div>
+            </section>
+
+            <section class="inventory-section">
+                <h3>Your Inventory</h3>
+                <div id="inventory-grid" class="inventory-grid"></div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
